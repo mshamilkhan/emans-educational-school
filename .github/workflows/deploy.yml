@@ -48,6 +48,6 @@ jobs:
           local-dir: ./dist/
           # Folder on Hostinger where the website lives. If your FTP account already
           # opens inside public_html, change this to: ./
-          server-dir: ./public_html/
+          server-dir: ./
           # Only changed files are uploaded; old build files are cleaned up.
           dangerous-clean-slate: false
