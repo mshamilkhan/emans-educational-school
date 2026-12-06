@@ -1,0 +1,53 @@
+# Automatically builds the website and uploads it to Hostinger
+# every time changes are pushed to the "main" branch on GitHub.
+#
+# One-time setup (GitHub repo → Settings → Secrets and variables → Actions → New repository secret):
+#   FTP_SERVER    e.g. ftp.yourdomain.com   (Hostinger hPanel → Files → FTP Accounts)
+#   FTP_USERNAME  e.g. u123456789.yourdomain.com
+#   FTP_PASSWORD  your FTP password
+#
+# You can also run it by hand: GitHub repo → Actions → "Deploy to Hostinger" → Run workflow.
+
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hostinger
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build the website
+        run: npm run build
+
+      - name: Upload to Hostinger
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./dist/
+          # Folder on Hostinger where the website lives. If your FTP account already
+          # opens inside public_html, change this to: ./
+          server-dir: ./public_html/
+          # Only changed files are uploaded; old build files are cleaned up.
+          dangerous-clean-slate: false
