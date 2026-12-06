@@ -21,11 +21,11 @@ export const school = {
   classesLabel: 'PG to Class 7',
   area: 'Motra & Alo Mahar, Daska Road',
   // SAMPLE contact details: replace phone and WhatsApp with real numbers
-  phone: '+92 3XX XXXXXXX',
-  whatsapp: '+92 3XX XXXXXXX',
-  email: 'mskeditors@gmail.com',
-  enquiryEmail: 'mskeditors@gmail.com', // every website form is delivered here
-  address: 'Daska Road, near Motra & Alo Mahar, Sialkot, Punjab',
+  phone: '+92 3323438709',
+  whatsapp: '+92 3323438709',
+  email: 'mshamilkhan11@gmail.com',
+  enquiryEmail: 'mshamilkhan11@gmail.com', // every website form is delivered here
+  address: 'New Town Motra near Grand Marriage Hall',
   hours: 'Mon–Sat · 7:30 am – 1:30 pm',
   currency: 'Rs.',
   bookshop: 'Hassan Book Depot',
@@ -42,7 +42,7 @@ export const stats = [
   { value: 'PG–7', label: 'Playgroup, KG1, KG2 and Classes 1 to 7' },
   { value: 'Rs. 1,800', label: 'Monthly fee, the same for every class' },
   { value: '10', label: 'Classes under one roof' },
-  { value: 'Daska Rd', label: 'Close to Motra and Alo Mahar' },
+  { value: 'Daska Rd', label: 'New Town Motra near Grand Marriage Hall' },
 ];
 
 export const pillars = [
