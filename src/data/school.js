@@ -32,7 +32,7 @@ export const school = {
   facebook: 'https://www.facebook.com/emanseducationalsystem/',
   instagram: 'https://www.instagram.com/emans.educational.system/',
   instagramHandle: '@emans.educational.system',
-  heroImage: 'students-running',
+  heroImage: 'autumn-welcome',
 };
 
 export const img = (name, size = 800) => `images/${name}-${size}.webp`;
