@@ -14,7 +14,7 @@
 export const school = {
   name: 'Emans Educational System',
   short: 'Emans',
-  tagline: 'Where curiosity grows into character.',
+  tagline: "Motra's #1 Ranked School.",
   intro:
     'A warm, ambitious school on Daska Road for families in Motra, Alo Mahar and nearby villages: Playgroup to Class 7, where every child is known by name.',
   session: '2026–27',
