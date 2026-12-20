@@ -40,7 +40,7 @@ export const srcSet = (name) => `images/${name}-800.webp 800w, images/${name}-14
 
 export const stats = [
   { value: 'PG–7', label: 'Playgroup, KG1, KG2 and Classes 1 to 7' },
-  { value: 'Rs. 1,800', label: 'Monthly fee, the same for every class' },
+  // { value: 'Rs. 1,800', label: 'Monthly fee, the same for every class' },
   { value: '10', label: 'Classes under one roof' },
   { value: 'Daska Rd', label: 'New Town Motra near Grand Marriage Hall' },
 ];
@@ -75,7 +75,7 @@ export const programs = [
 
 // Monthly tuition: the same for every class. No admission or transport charges are listed.
 export const fees = {
-  perStudent: 1800, // Rs. per student, per month
+  // perStudent: 1800, // Rs. per student, per month
   levels: ['PG', 'KG1', 'KG2', 'Class 1', 'Class 2', 'Class 3', 'Class 4', 'Class 5', 'Class 6', 'Class 7'],
 };
 
@@ -156,7 +156,7 @@ export const events = [
 // SAMPLE notices
 export const notices = [
   { date: '2026-12-04', cat: 'Academics', title: 'Mid-term syllabus shared', text: 'Class-wise syllabus for February mid-terms is available from class teachers and the school office.' },
-  { date: '2026-12-02', cat: 'Admissions', title: 'Admissions open: PG to Class 7', text: 'Families in Motra, Alo Mahar and nearby villages can apply online or visit the school on Daska Road. Monthly fee Rs. 1,800.' },
+  { date: '2026-12-02', cat: 'Admissions', title: 'Admissions open: PG to Class 7', text: 'Families in Motra, Alo Mahar and nearby villages can apply online or visit the school on Daska Road.' },
   { date: '2026-11-28', cat: 'General', title: 'Uniforms & books', text: 'School uniforms and books for all classes are available at Hassan Book Depot.' },
   { date: '2026-11-25', cat: 'Events', title: 'Colour Day memories', text: 'Thank you, parents, for dressing our little stars so beautifully for Colour Day. Photos are on our Facebook page.' },
   { date: '2026-11-15', cat: 'Academics', title: 'Young engineers showcase', text: 'Class 6 and 7 students presented their bottle-rocket and physics projects. Well done to every team.' },
@@ -189,7 +189,7 @@ export const documents = [
 
 export const faqs = [
   { q: 'Which classes do you offer?', a: 'We teach PG (Playgroup), KG1 and KG2, then Class 1 through Class 7.' },
-  { q: 'What is the monthly fee?', a: 'Tuition is Rs. 1,800 per student per month, the same for every class. Use the fee calculator to see the total for your family.' },
+  // { q: 'What is the monthly fee?', a: 'Tuition is Rs. 1,800 per student per month, the same for every class. Use the fee calculator to see the total for your family.' },
   { q: 'Where is the school?', a: 'On Daska Road, close to Motra and Alo Mahar in Sialkot district, within easy reach of the surrounding villages.' },
   { q: 'Do you provide school transport?', a: 'No, the school does not offer a transport service. Parents arrange drop-off and pick-up themselves.' },
   { q: 'Where can I buy uniforms and books?', a: 'Uniforms and books for every class are available at Hassan Book Depot.' },

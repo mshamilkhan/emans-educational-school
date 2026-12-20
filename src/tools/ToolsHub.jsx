@@ -1,6 +1,6 @@
 import Section from '../components/Section';
 import Icon from '../components/Icon';
-import FeeCalculator from './FeeCalculator';
+// import FeeCalculator from './FeeCalculator';
 import ClassFinder from './ClassFinder';
 import GradeCalculator from './GradeCalculator';
 import Timetable from './Timetable';
@@ -10,7 +10,7 @@ import Register from './Register';
 import { useStored } from '../utils';
 
 const parentTools = [
-  { id: 'fees', label: 'Fee calculator', icon: 'calc', desc: 'Rs. 1,800 per student. See your family’s total.', C: FeeCalculator },
+  // { id: 'fees', label: 'Fee calculator', icon: 'calc', desc: 'Rs. 1,800 per student. See your family’s total.', C: FeeCalculator },
   { id: 'class', label: 'Class finder', icon: 'cake', desc: 'Find the right class from your child’s date of birth.', C: ClassFinder },
   { id: 'grades', label: 'Result calculator', icon: 'chart', desc: 'Turn marks into a percentage and grade.', C: GradeCalculator },
   { id: 'timetable', label: 'Timetable', icon: 'clock', desc: 'See the weekly class schedule by stage.', C: Timetable },
@@ -26,7 +26,7 @@ const teacherTools = [
 export default function ToolsHub() {
   const [who, setWho] = useStored('tool-who', 'parents');
   const tools = who === 'teachers' ? teacherTools : parentTools;
-  const [picked, setPicked] = useStored('tool-picked', { parents: 'fees', teachers: 'gradebook' });
+  const [picked, setPicked] = useStored('tool-picked', { parents: 'class', teachers: 'gradebook' });
   const cur = picked[who];
   const setCur = (id) => setPicked({ ...picked, [who]: id });
   const t = tools.find((x) => x.id === cur) || tools[0];
@@ -40,7 +40,7 @@ export default function ToolsHub() {
       id="tools"
       eyebrow="Tools"
       title="Helpful tools for parents and teachers"
-      intro="Plan fees, check class placement and results, or run your classroom's results and attendance. Entries are remembered on this device."
+      intro="Check class placement and results, or run your classroom's results and attendance. Entries are remembered on this device."
     >
       <div className="who" role="group" aria-label="Tools for">
         <button className={who === 'parents' ? 'on' : ''} aria-pressed={who === 'parents'} onClick={() => setWho('parents')}>
